@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 232" width="960" height="232" role="img" aria-labelledby="t d">
+<title id="t">Judgment becomes machinery</title>
+<desc id="d">A loop of seven steps, left to right: operational failure, identify the cause, correct the problem,
+encode a durable control, validate the control, prevent recurrence, continue operating. The next failure starts the
+loop again. An encoded control lands in the narrowest place that will fire: a hook, a regression test, a scoped rule,
+a skill, and CLAUDE.md last.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path class="head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<style>
+  .bg { fill: #ffffff; }
+  .box { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1.5; }
+  .box.acc { fill: #ddf4ff; stroke: #257de0; stroke-width: 2; }
+  .lbl { fill: #1f2328; font: 600 13px system-ui, -apple-system, sans-serif; }
+  .num { fill: #59636e; font: 600 11px system-ui, -apple-system, sans-serif; }
+  .cap { fill: #59636e; font: 12px system-ui, -apple-system, sans-serif; }
+  .arrow { stroke: #8c959f; stroke-width: 1.5; fill: none; }
+  .back { stroke-dasharray: 5 4; }
+  .head { fill: #8c959f; }
+  .chip { fill: #ffffff; stroke: #257de0; stroke-width: 1.2; }
+  .chiptext { fill: #1f2328; font: 12px system-ui, -apple-system, sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    .bg, .chip { fill: #0d1117; }
+    .box { fill: #161b22; stroke: #30363d; }
+    .box.acc { fill: #0c2d4f; stroke: #338ced; }
+    .lbl, .chiptext { fill: #e6edf3; }
+    .num, .cap { fill: #9198a1; }
+    .arrow { stroke: #6e7681; } .head { fill: #6e7681; }
+    .chip { stroke: #338ced; }
+  }
+</style>
+<rect class="bg" width="960" height="232" rx="8"/>
+<rect class="box" x="20.0" y="62" width="109.1" height="72" rx="10"/><text class="num" x="30.0" y="79">1</text><text class="lbl" x="74.6" y="102" text-anchor="middle">Operational</text><text class="lbl" x="74.6" y="119" text-anchor="middle">failure</text><line class="arrow" x1="132.1" y1="98.0" x2="152.1" y2="98.0" marker-end="url(#ah)"/><rect class="box" x="155.1" y="62" width="109.1" height="72" rx="10"/><text class="num" x="165.1" y="79">2</text><text class="lbl" x="209.7" y="102" text-anchor="middle">Identify</text><text class="lbl" x="209.7" y="119" text-anchor="middle">the cause</text><line class="arrow" x1="267.3" y1="98.0" x2="287.3" y2="98.0" marker-end="url(#ah)"/><rect class="box" x="290.3" y="62" width="109.1" height="72" rx="10"/><text class="num" x="300.3" y="79">3</text><text class="lbl" x="344.9" y="102" text-anchor="middle">Correct the</text><text class="lbl" x="344.9" y="119" text-anchor="middle">problem</text><line class="arrow" x1="402.4" y1="98.0" x2="422.4" y2="98.0" marker-end="url(#ah)"/><rect class="box acc" x="425.4" y="62" width="109.1" height="72" rx="10"/><text class="num" x="435.4" y="79">4</text><text class="lbl" x="480.0" y="102" text-anchor="middle">Encode a</text><text class="lbl" x="480.0" y="119" text-anchor="middle">durable control</text><line class="arrow" x1="537.6" y1="98.0" x2="557.6" y2="98.0" marker-end="url(#ah)"/><rect class="box acc" x="560.6" y="62" width="109.1" height="72" rx="10"/><text class="num" x="570.6" y="79">5</text><text class="lbl" x="615.1" y="102" text-anchor="middle">Validate</text><text class="lbl" x="615.1" y="119" text-anchor="middle">the control</text><line class="arrow" x1="672.7" y1="98.0" x2="692.7" y2="98.0" marker-end="url(#ah)"/><rect class="box" x="695.7" y="62" width="109.1" height="72" rx="10"/><text class="num" x="705.7" y="79">6</text><text class="lbl" x="750.3" y="102" text-anchor="middle">Prevent</text><text class="lbl" x="750.3" y="119" text-anchor="middle">recurrence</text><line class="arrow" x1="807.9" y1="98.0" x2="827.9" y2="98.0" marker-end="url(#ah)"/><rect class="box" x="830.9" y="62" width="109.1" height="72" rx="10"/><text class="num" x="840.9" y="79">7</text><text class="lbl" x="885.4" y="102" text-anchor="middle">Continue</text><text class="lbl" x="885.4" y="119" text-anchor="middle">operating</text><path class="arrow back" d="M885.4,59 V40 Q885.4,30 875.4,30 H84.6 Q74.6,30 74.6,40 V58" marker-end="url(#ah)"/><rect class="bg" x="330.0" y="20" width="300" height="20"/><text class="cap" x="480.0" y="34" text-anchor="middle">The next failure starts the loop again</text><line class="arrow" x1="480.0" y1="137" x2="480.0" y2="160"/><text class="cap" x="480.0" y="176" text-anchor="middle">Lands in the narrowest place that will fire</text><rect class="chip" x="246.0" y="188" width="52" height="26" rx="13"/><text class="chiptext" x="272.0" y="205" text-anchor="middle">Hook</text><rect class="chip" x="308.0" y="188" width="118" height="26" rx="13"/><text class="chiptext" x="367.0" y="205" text-anchor="middle">Regression test</text><rect class="chip" x="436.0" y="188" width="94" height="26" rx="13"/><text class="chiptext" x="483.0" y="205" text-anchor="middle">Scoped rule</text><rect class="chip" x="540.0" y="188" width="48" height="26" rx="13"/><text class="chiptext" x="564.0" y="205" text-anchor="middle">Skill</text><rect class="chip" x="598.0" y="188" width="116" height="26" rx="13"/><text class="chiptext" x="656.0" y="205" text-anchor="middle">CLAUDE.md, last</text>
+</svg>

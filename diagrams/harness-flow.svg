@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d">
+<title id="t">How a task moves through the harness</title>
+<desc id="d">Six stages left to right: route to a skill, authorize (act, ask first, or never), act with hooks checking
+every edit, verify with evidence and controls, gate on CI, a stop gate and independent review, then report with proof.
+Failures caught while acting, verifying or gating feed a learning band that turns them into new hooks, tests, rules or
+skills, which flow back into routing and authorization.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path class="head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<style>
+  .bg { fill: #ffffff; }
+  .box { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1.5; }
+  .bar { fill: #257de0; }
+  .learn { fill: #ddf4ff; stroke: #257de0; stroke-width: 1.5; }
+  .title { fill: #1f2328; font: 600 16px system-ui, -apple-system, sans-serif; }
+  .lbl { fill: #1f2328; font: 600 14px system-ui, -apple-system, sans-serif; }
+  .num { fill: #257de0; font: 700 13px system-ui, -apple-system, sans-serif; }
+  .sub { fill: #31373d; font: 11.5px system-ui, -apple-system, sans-serif; }
+  .cap { fill: #59636e; font: 12px system-ui, -apple-system, sans-serif; }
+  .arrow { stroke: #8c959f; stroke-width: 1.5; fill: none; }
+  .dash { stroke-dasharray: 4 4; }
+  .head { fill: #8c959f; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #0d1117; }
+    .box { fill: #161b22; stroke: #30363d; }
+    .bar, .num { fill: #338ced; }
+    .learn { fill: #0c2d4f; stroke: #338ced; }
+    .title, .lbl { fill: #e6edf3; }
+    .sub { fill: #c9d1d9; }
+    .cap { fill: #9198a1; }
+    .arrow { stroke: #6e7681; } .head { fill: #6e7681; }
+  }
+</style>
+<rect class="bg" width="960" height="300" rx="8"/>
+<text class="title" x="16" y="28">How a task moves through the harness</text><text class="cap" x="16" y="46">Stock model in the middle. Everything in these boxes is engineering around it.</text><rect class="box" x="16.0" y="62" width="136.3" height="96" rx="10"/><rect class="bar" x="16.0" y="62" width="136.3" height="5" rx="2"/><text class="num" x="28.0" y="86">1</text><text class="lbl" x="42.0" y="87">Route</text><text class="sub" x="28.0" y="116">CLAUDE.md + 60 skills</text><text class="sub" x="28.0" y="136">one owner per task</text><line class="arrow" x1="155.3" y1="110.0" x2="171.3" y2="110.0" marker-end="url(#ah)"/><rect class="box" x="174.3" y="62" width="136.3" height="96" rx="10"/><rect class="bar" x="174.3" y="62" width="136.3" height="5" rx="2"/><text class="num" x="186.3" y="86">2</text><text class="lbl" x="200.3" y="87">Authorize</text><text class="sub" x="186.3" y="116">act, ask, or never</text><text class="sub" x="186.3" y="136">hard limits in hooks</text><line class="arrow" x1="313.7" y1="110.0" x2="329.7" y2="110.0" marker-end="url(#ah)"/><rect class="box" x="332.7" y="62" width="136.3" height="96" rx="10"/><rect class="bar" x="332.7" y="62" width="136.3" height="5" rx="2"/><text class="num" x="344.7" y="86">3</text><text class="lbl" x="358.7" y="87">Act</text><text class="sub" x="344.7" y="116">hooks check each edit</text><text class="sub" x="344.7" y="136">domains stay apart</text><line class="arrow" x1="472.0" y1="110.0" x2="488.0" y2="110.0" marker-end="url(#ah)"/><rect class="box" x="491.0" y="62" width="136.3" height="96" rx="10"/><rect class="bar" x="491.0" y="62" width="136.3" height="5" rx="2"/><text class="num" x="503.0" y="86">4</text><text class="lbl" x="517.0" y="87">Verify</text><text class="sub" x="503.0" y="116">evidence + a control</text><text class="sub" x="503.0" y="136">fresh eyes if final</text><line class="arrow" x1="630.3" y1="110.0" x2="646.3" y2="110.0" marker-end="url(#ah)"/><rect class="box" x="649.3" y="62" width="136.3" height="96" rx="10"/><rect class="bar" x="649.3" y="62" width="136.3" height="5" rx="2"/><text class="num" x="661.3" y="86">5</text><text class="lbl" x="675.3" y="87">Gate</text><text class="sub" x="661.3" y="116">CI + a stop gate</text><text class="sub" x="661.3" y="136">reviewer + 2nd model</text><line class="arrow" x1="788.7" y1="110.0" x2="804.7" y2="110.0" marker-end="url(#ah)"/><rect class="box" x="807.7" y="62" width="136.3" height="96" rx="10"/><rect class="bar" x="807.7" y="62" width="136.3" height="5" rx="2"/><text class="num" x="819.7" y="86">6</text><text class="lbl" x="833.7" y="87">Report</text><text class="sub" x="819.7" y="116">what changed + proof</text><text class="sub" x="819.7" y="136">blockers said once</text><rect class="learn" x="16" y="218" width="928" height="50" rx="10"/><text class="lbl" x="480.0" y="239" text-anchor="middle">Learn</text><text class="sub" x="480.0" y="257" text-anchor="middle">every caught failure becomes a hook, a test, a scoped rule or a skill, so it fires next time</text><line class="arrow dash" x1="400.8" y1="161" x2="400.8" y2="215" marker-end="url(#ah)"/><line class="arrow dash" x1="559.2" y1="161" x2="559.2" y2="215" marker-end="url(#ah)"/><line class="arrow dash" x1="717.5" y1="161" x2="717.5" y2="215" marker-end="url(#ah)"/><line class="arrow dash" x1="84.2" y1="215" x2="84.2" y2="161" marker-end="url(#ah)"/><line class="arrow dash" x1="242.5" y1="215" x2="242.5" y2="161" marker-end="url(#ah)"/><text class="cap" x="252.5" y="192.0">new controls</text><text class="cap" x="727.5" y="192.0">failures caught</text>
+</svg>
